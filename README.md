@@ -8,7 +8,7 @@
 
 *MECH6034 Computer-Aided Product Development (2023) · MSc Innovative Design & Technology · The University of Hong Kong · by **Lau Ling Kei***
 
-<img src="renders/hero.png" alt="Nested object" width="560" />
+<img src="docs/original/fusion_render.png" alt="3-layer nested object, Fusion 360 render" width="760" />
 
 </div>
 
@@ -36,7 +36,7 @@ Design an innovative **nested object with at least three loops**, in the traditi
 <table>
 <tr>
 <td width="55%"><img src="docs/original/fusion_workspace.png" /><br/><sub>Original model in Fusion 360</sub></td>
-<td width="45%"><img src="docs/original/fusion_render.png" /><br/><sub>Fusion 360 render</sub></td>
+<td width="45%"><img src="docs/original/fusion_top_view.png" /><br/><sub>Fusion 360 top view</sub></td>
 </tr>
 </table>
 
